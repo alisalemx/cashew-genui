@@ -37,7 +37,9 @@ function Cashew() {
   const panel = (inSheet: boolean) => <AgentPanel turns={agent.turns} busy={agent.busy} onAsk={agent.ask} onReset={agent.reset} onStop={agent.stop} inSheet={inSheet} />
 
   return (
-    <div className="min-h-svh lg:grid lg:grid-cols-[minmax(0,1fr)_440px]">
+    // On wide screens the dashboard and Ask Cashew stay together as one
+    // centred block, rather than drifting to opposite edges of the window.
+    <div className="min-h-svh lg:mx-auto lg:grid lg:max-w-[calc(64rem+440px)] lg:grid-cols-[minmax(0,1fr)_440px]">
       <div className="flex min-w-0 flex-col">
         <TopBar />
         <main className="@container mx-auto flex w-full max-w-5xl flex-1 flex-col gap-6 px-4 pt-6 pb-24 sm:px-6 lg:px-8 lg:pb-12">
@@ -124,7 +126,7 @@ function moveCards(change: () => void) {
 
 function TopBar() {
   return (
-    <header className="flex items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+    <header className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
       <a href="/" className="flex items-center gap-2 font-semibold tracking-[-0.02em]">
         <CashewMark />
         Cashew Bank
@@ -198,7 +200,7 @@ function Greeting() {
 
 function Footer() {
   return (
-    <footer className="flex flex-col gap-1 px-4 pt-4 pb-8 font-mono text-[11px] text-muted-foreground sm:px-6 lg:px-8">
+    <footer className="mx-auto flex w-full max-w-5xl flex-col gap-1 px-4 pt-4 pb-8 font-mono text-[11px] text-muted-foreground sm:px-6 lg:px-8">
       <p>Cashew is a made-up bank. Every account, person, and number here is fictional.</p>
       <p>
         Designed and built by{" "}

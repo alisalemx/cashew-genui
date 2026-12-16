@@ -35,7 +35,10 @@ Ali Salem.
   one stays), and its cards fill two columns that stack independently
   (`DashboardLayout` in `src/genui/registry.tsx`), so each card keeps its own
   height and none stretches to match its neighbour. Holdings sits under TFSA
-  to even out the columns. Chart gridlines keep at least a quarter of a step
+  to even out the columns. On wide screens the
+  header, dashboard, and Ask Cashew panel stay together as one centred block,
+  at most the dashboard's 1024px plus the panel's 440px, so they don't drift
+  to opposite edges of a large monitor. Chart gridlines keep at least a quarter of a step
   away from the average line (`axisTicks` in `src/genui/charts.tsx`), and
   charts carry no title, so the browser shows no tooltip of its own. Anything that floats
   over content on hover, like chart tooltips, is frosted glass (`frosted`) as
