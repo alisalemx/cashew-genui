@@ -4,6 +4,8 @@ Cashew is a made-up Canadian bank whose assistant builds every answer from the b
 
 Designed and built by Ali Salem.
 
+![Cashew's home screen: net worth, accounts, spending, and recent transactions, with the Ask Cashew panel suggesting questions](docs/screenshot.png)
+
 ## Why Jev
 
 Most AI assistants write every answer from scratch. That takes several seconds, and what reaches the screen is something nobody checked. Jev is a model built to choose between options, so this experiment asks how much of an assistant's work choosing can cover before writing is needed.

@@ -7,7 +7,7 @@ Ali Salem.
 ## Decisions
 
 - **Design direction:** Playful tech, adapted for product UI: big grotesk
-  figures (Geist), small Geist Mono labels, sentence case, one bold flat blush
+  figures (Inter), small Geist Mono labels, sentence case, one bold flat blush
   block per screen (`highlight`), brand cobalt for marks and actions. Green is
   only for good news in numbers. The cashew mark is cobalt on a blush tile,
   centred on the outline's bounds (its area centre sits about 1px low and
