@@ -1,5 +1,7 @@
 # Cashew, a generative UI demo
 
+**Visibility:** the GitHub repo `alisalemx/cashew-genui` is public, so anyone can read its files, commit messages, and history.
+
 Cashew is a made-up Canadian bank. Its assistant builds every answer from the
 Cashew design system on the spot. It's live at genui.alisalem.ca, credited to
 Ali Salem.
